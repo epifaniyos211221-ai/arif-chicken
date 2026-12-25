@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+  <defs>
+    <linearGradient id="goldBody" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="45%" stop-color="#FFC107"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="goldComb" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D98A04"/>
+    </linearGradient>
+    <linearGradient id="goldCrest" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE57F"/>
+      <stop offset="100%" stop-color="#FFC107"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#141414"/>
+  <radialGradient id="glow" cx="50%" cy="50%" r="48%">
+    <stop offset="0%" stop-color="#292218"/>
+    <stop offset="72%" stop-color="#141414"/>
+  </radialGradient>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <g transform="translate(-18.2, -8.2) scale(1.04)">
+    <!-- Flowing 3-lobe Rooster Comb (classic rounded poultry wave — zero crown spikes) -->
+    <path d="M168 184
+             C134 156, 128 110, 158 92
+             C182 78, 206 96, 210 124
+             C214 78, 250 56, 282 72
+             C310 86, 306 126, 290 152
+             C312 134, 344 138, 350 164
+             C354 182, 336 198, 314 202
+             Z"
+          fill="url(#goldComb)"/>
+
+    <!-- Head, Proud Hooked Beak, Flowing Neck & 3 Sweeping Chest Feathers -->
+    <path d="M196 170
+             C140 194, 108 248, 114 314
+             C120 368, 152 408, 196 426
+             C186 392, 192 356, 214 328
+             C202 368, 214 406, 250 426
+             C242 394, 248 360, 268 336
+             C260 370, 272 402, 308 420
+             C300 382, 308 338, 334 304
+             C346 288, 350 272, 348 258
+             L384 246
+             C376 238, 366 234, 352 232
+             L424 222
+             C398 186, 358 164, 308 160
+             C266 156, 226 158, 196 170 Z"
+          fill="url(#goldBody)"/>
+
+    <!-- Sleek crisp upper-beak contour notch -->
+    <path d="M336 226 L422 222 L352 238 Z" fill="#141414"/>
+
+    <!-- Smooth Rounded Rooster Wattle beneath throat -->
+    <path d="M334 260
+             C358 266, 376 290, 364 316
+             C354 336, 330 334, 322 316
+             C314 298, 322 276, 334 260 Z"
+          fill="url(#goldComb)"/>
+    <path d="M335 262 C324 282, 319 302, 326 320" fill="none" stroke="#141414" stroke-width="6.5" stroke-linecap="round"/>
+
+    <!-- Two tapered organic crescent feather cuts (zero blunt ends!) -->
+    <path d="M168 372
+             C160 318, 186 266, 238 242
+             C202 272, 182 316, 180 374
+             C176 382, 170 382, 168 372 Z"
+          fill="#141414"/>
+    <path d="M224 384
+             C220 334, 246 290, 290 272
+             C258 298, 238 336, 236 386
+             C232 394, 226 394, 224 384 Z"
+          fill="#141414"/>
+
+    <!-- Soft tapered gold edge sheen along left neck curve -->
+    <path d="M192 182
+             C148 206, 124 252, 126 306
+             C127 322, 130 336, 134 348
+             C134 298, 152 246, 198 206
+             C226 182, 260 172, 296 172
+             C256 164, 220 168, 192 182 Z"
+          fill="url(#goldCrest)" opacity="0.72"/>
+
+    <!-- Fierce sleek rooster eye + bright glint -->
+    <path d="M282 198 C298 186, 320 186, 334 198 C318 212, 298 212, 282 198 Z" fill="#141414"/>
+    <circle cx="309" cy="196" r="4.2" fill="#FFE57F"/>
+  </g>
+</svg>

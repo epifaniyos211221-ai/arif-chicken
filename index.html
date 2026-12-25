@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Arif Chicken | አሪፍ ቺከን — Golden Crispy Fried Chicken</title>
+  <meta name="description" content="Arif Chicken (አሪፍ ቺከን) — Order golden crispy fried chicken buckets, juicy brioche burgers, honey-butter wings, loaded fries, and chilled drinks with live tracking and direct chat." />
+
+  <!-- PWA & Mobile App Meta -->
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#141414" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="application-name" content="Arif Chicken" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Arif Chicken" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- Flat Root Icons (Vector SVG + Crisp PNG Fallbacks) -->
+  <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+
+  <!-- Typography: Plus Jakarta Sans + Inter + Noto Sans Ethiopic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <!-- Fixed Frosted Top Header -->
+    <header id="app-header" class="app-header">
+      <button type="button" class="brand-lockup" id="btn-brand-home" aria-label="Arif Chicken Home">
+        <img src="./logo.svg" alt="Arif Chicken Rooster logo" class="brand-logo" width="38" height="38" decoding="async" />
+        <div class="brand-copy">
+          <span class="brand-am">አሪፍ ቺከን</span>
+          <span class="brand-en">ARIF CHICKEN</span>
+        </div>
+      </button>
+
+      <div class="header-controls">
+        <!-- Interactive Globe Language Dropdown -->
+        <div class="lang-picker" id="lang-picker">
+          <button type="button" class="lang-trigger" id="lang-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Select Language">
+            <span class="ico" data-icon="globe"></span>
+            <span id="lang-current-label">አማርኛ</span>
+            <span class="ico ico-xs" data-icon="chevronDown"></span>
+          </button>
+          <div class="lang-menu hidden" id="lang-menu" role="listbox" aria-label="Language options">
+            <button type="button" class="lang-option active" role="option" data-lang="am">
+              <span class="lang-opt-native">አማርኛ</span>
+              <span class="lang-opt-sub">Amharic</span>
+              <span class="lang-check" data-icon="check"></span>
+            </button>
+            <button type="button" class="lang-option" role="option" data-lang="en">
+              <span class="lang-opt-native">English</span>
+              <span class="lang-opt-sub">EN</span>
+              <span class="lang-check" data-icon="check"></span>
+            </button>
+            <button type="button" class="lang-option" role="option" data-lang="om">
+              <span class="lang-opt-native">Afaan Oromoo</span>
+              <span class="lang-opt-sub">Oromo</span>
+              <span class="lang-check" data-icon="check"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Notification Bell -->
+        <button type="button" class="hdr-icon-btn" id="btn-notifications" aria-label="Notifications">
+          <span class="ico" data-icon="bell"></span>
+          <span id="notif-badge" class="hdr-badge hidden">0</span>
+        </button>
+
+        <!-- Shopping Cart Icon with Bounce Badge -->
+        <button type="button" class="hdr-icon-btn hdr-cart-btn" id="btn-header-cart" aria-label="Shopping Cart">
+          <span class="ico" data-icon="bag"></span>
+          <span id="cart-badge" class="hdr-badge gold hidden">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable View Container -->
+    <main id="app-main" class="app-main">
+      <section id="view-home" class="tab-view active" aria-label="Home"></section>
+      <section id="view-menu" class="tab-view" aria-label="Menu"></section>
+      <section id="view-orders" class="tab-view" aria-label="Orders and Live Chat"></section>
+      <section id="view-support" class="tab-view" aria-label="Report and Support"></section>
+      <section id="view-info" class="tab-view" aria-label="App Info and Settings"></section>
+    </main>
+
+    <!-- Premium Espresso Frosted Mobile Bottom Navigation -->
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Primary Navigation">
+      <button type="button" class="nav-btn active" data-tab="home" aria-current="page">
+        <span class="nav-pill"><span class="ico" data-icon="home"></span></span>
+        <span class="nav-label" data-nav-label="home">መነሻ</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="menu">
+        <span class="nav-pill"><span class="ico" data-icon="utensils"></span></span>
+        <span class="nav-label" data-nav-label="menu">ሜኑ</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="orders">
+        <span class="nav-pill">
+          <span class="ico" data-icon="receipt"></span>
+          <span id="nav-orders-dot" class="nav-dot hidden"></span>
+        </span>
+        <span class="nav-label" data-nav-label="orders">ትዕዛዞች</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="support">
+        <span class="nav-pill"><span class="ico" data-icon="lifebuoy"></span></span>
+        <span class="nav-label" data-nav-label="support">ድጋፍ</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="info">
+        <span class="nav-pill"><span class="ico" data-icon="info"></span></span>
+        <span class="nav-label" data-nav-label="info">መረጃ</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Fly-to-Cart Particle Layer -->
+  <div id="fly-layer" class="fly-layer" aria-hidden="true"></div>
+
+  <!-- Bottom Sheet / Modal Host -->
+  <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true">
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div id="modal-sheet" class="modal-sheet"></div>
+  </div>
+
+  <!-- Toast Root -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- Completely flat classic scripts (zero subfolder errors, works everywhere) -->
+  <script src="./i18n.js" defer></script>
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
